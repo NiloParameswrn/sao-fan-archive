@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<!--
+    SAO Fan Archive · Contact / Join
+    Modul 293 · K4 Formulare
+    Author: Nilomika Parameswaran
+    Date: 2026-05
+-->
+<html lang="en">
+<head>
+    <!-- ============ METADATA ============ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Join the SAO Fan Archive  — a community of Sword Art Online fans. Register and share your favorite arcs, characters and moments.">
+    <meta name="keywords" content="SAO Fan, Sword Art Online, Fan Registration, Community">
+
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Join | SAO Fan Archive</title>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+    <figure>
+        <img src="img/android-chrome-192x192.png" alt="SAO Fan logo" width="60">
+    </figure>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="watch-order.html">Watch Order</a></li>
+            <li><a href="characters.html">Characters</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="contact.html" aria-current="page">Join</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ============ MAIN CONTENT ============ -->
+<main>
+
+    <!-- ===== PAGE INTRO ===== -->
+    <section id="page-intro" aria-labelledby="page-title">
+        <p><small>// 05</small></p>
+        <h1 id="page-title">Join the Fan Archive</h1>
+        <p><small>register · share · connect</small></p>
+
+        <p>
+            Become part of the <strong>SAO Fan Archive</strong> community.
+            Fill out the form below to register and share your favorite
+            characters, arcs and moments with other fans.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- ===== THE FORM ===== -->
+    <!--
+        action = where the form data is sent
+        method = "post" because we send sensitive data (password!)
+    -->
+    <section id="form-section" aria-labelledby="form-title">
+        <h2 id="form-title">Fan Registration</h2>
+
+        <form action="https://gibm.becknet.ch/formular/formular.php"
+              method="post"
+              autocomplete="on">
+
+            <!-- ===== FIELDSET 1: ACCOUNT INFO ===== -->
+            <!--
+                <fieldset> groups related form fields together
+                <legend> describes the group
+                Screenreaders announce: "Account Information group"
+            -->
+            <fieldset>
+                <legend>Account Information</legend>
+
+                <!-- Username (text + pattern) -->
+                <p>
+                    <label for="username">Username *</label>
+                    <input type="text"
+                           id="username"
+                           name="username"
+                           required
+                           minlength="3"
+                           maxlength="20"
+                           pattern="[a-zA-Z0-9_]+"
+                           placeholder="e.g. KiritoFan2026"
+                           autofocus
+                           size="30">
+                    <!--
+                        autofocus = cursor jumps here automatically on page load
+                        pattern = only letters, numbers and underscore allowed
+                        size = visual width of the field (30 characters wide)
+                    -->
+                </p>
+
+                <!-- Email -->
+                <p>
+                    <label for="email">Email Address *</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           required
+                           placeholder="your.name@example.com">
+                </p>
+
+                <!-- Password -->
+                <p>
+                    <label for="password">Password *</label>
+                    <input type="password"
+                           id="password"
+                           name="password"
+                           required
+                           minlength="8"
+                           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                           placeholder="Min. 8 chars, 1 uppercase, 1 number"
+                           title="Min 8 characters with at least 1 uppercase letter and 1 number">
+                </p>
+
+                <!-- Date of Birth -->
+                <p>
+                    <label for="birthdate">Date of Birth *</label>
+                    <input type="date"
+                           id="birthdate"
+                           name="birthdate"
+                           required
+                           min="1900-01-01"
+                           max="2015-12-31">
+                </p>
+            </fieldset>
+
+            <!-- ===== FIELDSET 2: SAO PREFERENCES ===== -->
+            <fieldset>
+                <legend>Your SAO Preferences</legend>
+
+                <!-- Number: Rating (min/max) -->
+                <p>
+                    <label for="rating">How would you rate SAO? (1-10) *</label>
+                    <input type="number"
+                           id="rating"
+                           name="rating"
+                           required
+                           min="1"
+                           max="10"
+                           value="8"
+                           placeholder="1-10">
+                    <!-- value = pre-filled default value -->
+                </p>
+
+                <!-- Text Input: Favorite Character (free input - many possible characters!) -->
+                <p>
+                    <label for="favorite-char">Your favorite character *</label>
+                    <input type="text"
+                           id="favorite-char"
+                           name="favorite-char"
+                           required
+                           minlength="2"
+                           maxlength="30"
+                           placeholder="e.g. Kirito, Asuna, Yuuki, Eugeo...">
+                </p>
+
+                <!-- Radio Buttons: How do you watch SAO? (Einfachauswahl) -->
+                <fieldset>
+                    <legend>How do you watch SAO? *</legend>
+
+                    <p>
+                        <input type="radio" id="watch-sub" name="watch-style" value="subbed" required>
+                        <label for="watch-sub">Subbed (Japanese with subtitles)</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="watch-dub" name="watch-style" value="dubbed">
+                        <label for="watch-dub">Dubbed (English voice)</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="watch-both" name="watch-style" value="both">
+                        <label for="watch-both">Both / depends on mood</label>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Which arcs have you watched?</legend>
+
+                    <p>
+                        <input type="checkbox" id="arc-aincrad" name="arcs-watched[]" value="aincrad">
+                        <label for="arc-aincrad">Aincrad Arc</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="arc-fairy" name="arcs-watched[]" value="fairy-dance">
+                        <label for="arc-fairy">Fairy Dance Arc</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="arc-phantom" name="arcs-watched[]" value="phantom-bullet">
+                        <label for="arc-phantom">Phantom Bullet Arc</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="arc-alicization" name="arcs-watched[]" value="alicization">
+                        <label for="arc-alicization">Alicization Arc</label>
+                    </p>
+                </fieldset>
+
+                <!-- Dropdown: Favorite World -->
+                <p>
+                    <label for="world">Favorite World *</label>
+                    <select id="world" name="favorite-world" required>
+                        <option value="">-- Please choose --</option>
+                        <option value="aincrad">Aincrad (SAO)</option>
+                        <option value="alfheim">Alfheim (ALO)</option>
+                        <option value="gungale">Gun Gale (GGO)</option>
+                        <option value="underworld">Underworld (UW)</option>
+                    </select>
+                </p>
+
+                <!-- Readonly field: pre-set quote (demonstrates readonly) -->
+                <p>
+                    <label for="favorite-quote">Iconic SAO Quote</label>
+                    <input type="text"
+                           id="favorite-quote"
+                           name="favorite-quote"
+                           value="This is no longer a game."
+                           readonly
+                           size="50">
+                    <!-- readonly = visible but cannot be edited by user -->
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your Message</legend>
+
+                <!-- Textarea: long text -->
+                <p>
+                    <label for="message">Your favorite SAO moment *</label>
+                    <textarea id="message"
+                              name="message"
+                              required
+                              minlength="20"
+                              maxlength="500"
+                              rows="5"
+                              cols="50"
+                              placeholder="Tell us about your favorite moment from the series..."></textarea>
+                </p>
+            </fieldset>
+
+            <!-- ===== TERMS & SUBMIT ===== -->
+            <fieldset>
+                <legend>Terms</legend>
+
+                <p>
+                    <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                    <label for="terms">I accept that this is a fan project and not affiliated with the official SAO
+                        franchise *</label>
+                </p>
+            </fieldset>
+
+            <!-- Submit + Reset Buttons -->
+            <p>
+                <button type="submit">Join the Archive</button>
+                <button type="reset">Reset Form</button>
+            </p>
+
+            <p><small>* required fields</small></p>
+        </form>
+    </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+    <p>
+        Sword Art Online © Reki Kawahara / ASCII Media Work
+    </p>
+    <p>
+
+        Built with HTML, CSS &amp; <span role="img" aria-label="love">❤ by Nilomika Parameswaran</span> ·
+        <time datetime="2026">2026</time>
+    </p>
+
+    <address>
+        Contact: <a href="mailto:nilomika.parameswaran@bbzbl-it.ch">nilomika.parameswaran@bbzbl-it.ch</a>
+    </address>
+</footer>
+
+</body>
+</html>

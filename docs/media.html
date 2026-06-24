@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<!--
+    SAO Fan Archive · Media
+    Modul 293 · K5 Links & Medien
+    Author: Nilomika Parameswaran
+    Date: 2026-06
+-->
+<html lang="en">
+<head>
+    <!-- ============ METADATA ============ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SAO Media Gallery — images, opening theme, official trailer and the A-1 Pictures studio location. Explore Sword Art Online in pictures, sound and video.">
+    <meta name="keywords" content="SAO Media, Sword Art Online, Trailer, Opening, Crossing Field, A-1 Pictures">
+
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Media | SAO Fan Archive</title>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+    <figure>
+        <img src="img/android-chrome-192x192.png" alt="SAO Fan logo" width="60">
+    </figure>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="watch-order.html">Watch Order</a></li>
+            <li><a href="characters.html">Characters</a></li>
+            <li><a href="media.html" aria-current="page">Media</a></li>
+            <li><a href="contact.html">Join</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ============ MAIN CONTENT ============ -->
+<main>
+
+    <!-- ===== PAGE INTRO ===== -->
+    <section id="page-intro" aria-labelledby="page-title">
+        <p><small>// 06</small></p>
+        <h1 id="page-title">Media Gallery</h1>
+        <p><small>images · sound · video</small></p>
+
+        <p>
+            Experience <strong>Sword Art Online</strong> in pictures, sound and video.
+            This page features a character gallery, the iconic opening theme,
+            the official trailer and the real-world location of the animation studio.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- ===== SECTION 1: IMAGE GALLERY (local images) ===== -->
+    <section id="gallery" aria-labelledby="gallery-title">
+        <h2 id="gallery-title">Character Gallery</h2>
+        <p>
+            These images are stored <strong>locally</strong> in my project. I converted them
+            to the modern <abbr title="Web Picture format">WebP</abbr> format to reduce file
+            size while keeping the same visual quality.
+        </p>
+
+        <!--
+            <picture> lets the browser choose the best format:
+            - If the browser supports WebP -> loads the smaller .webp
+            - If not -> falls back to .jpg
+        -->
+        <ul>
+            <li>
+                <figure>
+                    <picture>
+                        <source srcset="img/char-kirito.webp" type="image/webp">
+                        <img src="img/char-kirito.jpg"
+                             alt="Kirito, the Black Swordsman, wielding his dual blades"
+                             loading="lazy"
+                             width="300">
+                    </picture>
+                    <figcaption>Kirito · The Black Swordsman</figcaption>
+                </figure>
+            </li>
+            <li>
+                <figure>
+                    <picture>
+                        <source srcset="img/char-asuna.webp" type="image/webp">
+                        <img src="img/char-asuna.jpg"
+                             alt="Asuna, the Flash, in her Knights of the Blood uniform"
+                             loading="lazy"
+                             width="300">
+                    </picture>
+                    <figcaption>Asuna · The Flash</figcaption>
+                </figure>
+            </li>
+            <li>
+                <figure>
+                    <picture>
+                        <source srcset="img/sao-group.webp" type="image/webp">
+                        <img src="img/sao-group.jpg"
+                             alt="The main SAO party gathered together"
+                             loading="lazy"
+                             width="300">
+                    </picture>
+                    <figcaption>The Party · Aincrad</figcaption>
+                </figure>
+            </li>
+        </ul>
+
+        <!-- Image format comparison table -->
+        <h3>Image Format Comparison</h3>
+        <table>
+            <thead>
+            <tr>
+                <th>Image</th>
+                <th>JPG</th>
+                <th>WebP</th>
+                <th>Saving</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Kirito</td>
+                <td>137 KB</td>
+                <td>67.1 KB</td>
+                <td>−51%</td>
+            </tr>
+            <tr>
+                <td>Asuna</td>
+                <td>188 KB</td>
+                <td>89.5 KB</td>
+                <td>−52%</td>
+            </tr>
+            <tr>
+                <td>Group</td>
+                <td>220 KB</td>
+                <td>167 KB</td>
+                <td>−24%</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- ===== SECTION 2: AUDIO (local) ===== -->
+    <section id="audio-section" aria-labelledby="audio-title">
+        <h2 id="audio-title">Opening Theme</h2>
+        <p>
+            A short excerpt of <cite>Crossing Field</cite> by <strong>LiSA</strong> —
+            the iconic first opening of Sword Art Online. The audio is stored
+            <strong>locally</strong> as an <abbr title="MPEG Audio Layer III">MP3</abbr> file.
+        </p>
+
+        <!--
+            <audio> with controls shows a native player.
+            We provide one source here (MP3).
+        -->
+        <figure>
+            <audio controls preload="metadata">
+                <source src="audio/crossing-field-snippet.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+                <a href="audio/crossing-field-snippet.mp3">Download the audio file</a>.
+            </audio>
+            <figcaption>
+                <cite>Crossing Field</cite> — LiSA (excerpt, educational use)
+                <p>
+                    <a href="https://open.spotify.com/track/4BvuZVf9KyBN3QiPfeI9hw"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Listen to the full song on Spotify ↗
+                    </a>
+                </p>
+            </figcaption>
+        </figure>
+
+        <p>
+            <small>
+                Note: This is a short excerpt used for educational and fan purposes and it's not the full audio.
+                "Crossing Field" © LiSA / Aniplex / SACRA Music.
+            </small>
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- ===== SECTION 3: VIDEO (external - YouTube iframe) ===== -->
+    <section id="video-section" aria-labelledby="video-title">
+        <h2 id="video-title">Official Trailer</h2>
+        <p>
+            The official trailer, embedded <strong>externally</strong> from YouTube
+            (Crunchyroll Collection channel).
+        </p>
+
+        <figure>
+            <!-- External video embed via iframe -->
+            <iframe width="560" height="315"
+                    src="https://www.youtube.com/embed/Z7oiq9LDm8k?si=nE7W6jBj-FMjE-62"
+                    title="Sword Art Online — Official Trailer"
+                    allow="accelerometer; clipboard-write; encrypted-media; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+            <figcaption>SAO Official Trailer — via YouTube (Crunchyroll)</figcaption>
+        </figure>
+    </section>
+
+    <hr>
+
+    <!-- ===== SECTION 4: MAP (external - Google Maps iframe) ===== -->
+    <section id="map-section" aria-labelledby="map-title">
+        <h2 id="map-title">Studio Location</h2>
+        <p>
+            Sword Art Online is animated by <strong>A-1 Pictures</strong>.
+            Their Asagaya 2nd Studio is located in Suginami, Tokyo — shown below
+            via an embedded <strong>Google Maps</strong> iframe.
+        </p>
+
+        <figure>
+            <!-- External map embed via iframe -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.0753912748974!2d139.63425952591118!3d35.69976232258125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f3000b707fcf%3A0x7f525db7a467eab0!2sA-1%20Pictures%20Inc.%20Asagaya%202nd%20Studio!5e0!3m2!1sde!2sch!4v1781180475139!5m2!1sde!2sch"
+                    width="600" height="450"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="A-1 Pictures Studio Location in Tokyo"></iframe>
+            <figcaption>A-1 Pictures · Asagaya 2nd Studio, Tokyo</figcaption>
+        </figure>
+    </section>
+
+    <hr>
+
+    <!-- ===== SECTION 5: WHERE TO WATCH (external links) ===== -->
+    <section id="streaming" aria-labelledby="streaming-title">
+        <h2 id="streaming-title">Where to Watch</h2>
+        <p>
+            SAO is available on several streaming platforms. These are
+            <strong>external links</strong> that open in a <strong>new tab.</strong>
+        </p>
+
+        <ul>
+            <li>
+                <a href="https://www.crunchyroll.com" target="_blank" rel="noopener noreferrer">
+                    Crunchyroll ↗
+                </a>
+            </li>
+            <li>
+                <a href="https://www.netflix.com" target="_blank" rel="noopener noreferrer">
+                    Netflix ↗
+                </a>
+            </li>
+            <li>
+                <a href="https://www.wakanim.tv" target="_blank" rel="noopener noreferrer">
+                    Wakanim ↗
+                </a>
+            </li>
+        </ul>
+    </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+    <p>
+        Sword Art Online © Reki Kawahara / ASCII Media Works
+    </p>
+    <p>
+
+        Built with HTML, CSS &amp; <span role="img" aria-label="love">❤ by Nilomika Parameswaran</span> ·
+        <time datetime="2026">2026</time>
+    </p>
+
+    <!-- Contact links: email (mailto) and phone (tel) -->
+    <address>
+        Contact: <a href="mailto:nilomika.parameswaran@bbzbl-it.ch">nilomika.parameswaran@bbzbl-it.ch</a>
+    </address>
+
+    <nav aria-label="Footer navigation">
+        <ul>
+            <li><a href="contact.html">Join</a></li>
+            <li>
+                <a href="https://en.wikipedia.org/wiki/Sword_Art_Online"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Wikipedia ↗
+                </a>
+            </li>
+        </ul>
+    </nav>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <!-- ============ METADATA (K3 Detailziel: Metadaten) ============ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SAO Fanpage — a fan-made tribute to Sword Art Online. Watch order, arcs, characters and trivia in one place.">
+    <meta name="keywords" content="Sword Art Online, SAO, Anime, Fanpage, Aincrad, Kirito, Asuna">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Home | SAO Fan Archive</title>
+</head>
+<body>
+
+<!-- ============ HEADER (Layout-Struktur) ============ -->
+<header>
+    <!-- Site logo ;P -->
+    <figure>
+        <img src="img/android-chrome-192x192.png" alt="SAO Fan logo" width="60">
+    </figure>
+
+    <!-- Main navigation (Layout-Struktur) -->
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="watch-order.html">Watch Order</a></li>
+            <li><a href="characters.html">Characters</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="contact.html">Join</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ============ MAIN CONTENT (nur ein <main> per page!) ============ -->
+<main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" aria-labelledby="hero-title">
+        <!-- Only ONE <h1> per page -->
+        <h1 id="hero-title">Sword Art Online</h1>
+
+        <p>
+            A tribute to the world of <strong>Aincrad</strong>, <strong>Alfheim</strong>
+            and <strong>Underworld</strong> — caught between game and reality.
+            An archive for fans: watch order, arcs, characters and trivia in one place.
+        </p>
+    </section>
+
+    <!-- ===== SYSTEM INFO (Definition List = perfect for key/value data) ===== -->
+    <section id="system-info" aria-labelledby="system-info-title">
+        <h2 id="system-info-title">// System Info</h2>
+
+        <!-- <dl> = description list, perfect for label/value pairs -->
+        <dl>
+            <dt>Original Title</dt>
+            <dd lang="ja">ソードアート・オンライン</dd>
+
+            <dt>Author</dt>
+            <dd>Reki Kawahara</dd>
+
+            <dt>Studio</dt>
+            <dd>A-1 Pictures</dd>
+
+            <dt>Start</dt>
+            <!-- <time> with datetime attribute is machine-readable -->
+            <dd><time datetime="2012-07">July 2012</time></dd>
+
+            <dt>Episodes</dt>
+            <dd>96 + Movies</dd>
+
+            <dt>Genre</dt>
+            <dd>Action · Sci-Fi · Adventure</dd>
+        </dl>
+    </section>
+
+    <!-- ===== ABOUT THE SERIES ===== -->
+    <section id="about" aria-labelledby="about-title">
+        <p><small>// 01</small></p>
+        <h2 id="about-title">About the Series</h2>
+        <p><code>overview.md</code></p>
+
+        <p>
+            In the year <time datetime="2022">2022</time>,
+            <abbr title="Sword Art Online">SAO</abbr> launches — the first full-dive
+            <abbr title="Virtual Reality Massive Multiplayer Online Role-Playing Game">VRMMORPG</abbr>.
+            <em>10,000 players</em> log in on launch day… and discover they
+            <strong>can no longer log out</strong>.
+        </p>
+
+        <p>
+            Creator Akihiko Kayaba reveals the rule of the game:
+            <mark>those who die in the game, die in real life.</mark>
+            Reach floor 100 of the steel castle Aincrad and defeat the final boss to be free.
+        </p>
+
+        <!-- <blockquote> for quotes -->
+        <blockquote cite="https://en.wikipedia.org/wiki/Sword_Art_Online">
+            <p>
+                "This is no longer a game. Welcome to the world of Sword Art Online."
+            </p>
+            <footer>— Akihiko Kayaba, <cite>SAO Ep. 1</cite></footer>
+        </blockquote>
+
+        <!-- Sub-list with key data of the series -->
+        <h3>Key Data</h3>
+        <ul>
+            <li><strong>Light Novel:</strong> <time datetime="2009">2009</time> · ASCII Media Works</li>
+            <li><strong>Anime Start:</strong> <time datetime="2012">2012</time> · A-1 Pictures</li>
+            <li><strong>Seasons:</strong> 4 + Movies</li>
+            <li><strong>Worlds:</strong> SAO · ALO · GGO · UW</li>
+            <li><strong>Status:</strong> ongoing</li>
+        </ul>
+    </section>
+
+    <!-- ===== SIDEBAR / TIP (aside = related but not main content) ===== -->
+    <aside aria-label="Reading tip">
+        <h2>Did you know?</h2>
+        <p>
+            Reki Kawahara originally wrote SAO as a free web novel in 2002 —
+            7 years before the official Light Novel release.
+        </p>
+    </aside>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+
+    <p>
+        Sword Art Online © Reki Kawahara / ASCII Media Works
+    </p>
+    <p>
+
+        Built with HTML, CSS &amp; <span role="img" aria-label="love">❤ by Nilomika Parameswaran</span> ·
+        <time datetime="2026">2026</time>
+    </p>
+
+    <!-- Contact and external links -->
+    <nav aria-label="Footer navigation">
+        <ul>
+            <li><a href="contact.html">Contact / Join</a></li>
+            <li><a href="mailto:nilomika.parameswaran@bbzbl-it.ch">nilomika.parameswaran@bbzbl-it.ch</a></li>
+            <li>
+                <a href="https://en.wikipedia.org/wiki/Sword_Art_Online"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Wikipedia ↗
+                </a>
+            </li>
+        </ul>
+    </nav>
+</footer>
+
+</body>
+</html>
